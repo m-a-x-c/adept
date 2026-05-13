@@ -1,0 +1,24 @@
+{
+  "raw_row_count": 4457,
+  "missing_date_dropped": 0,
+  "missing_close_dropped": 0,
+  "duplicate_count": 0,
+  "invalid_ohlc_dropped": 0,
+  "missing_day_count": 0,
+  "imputed_single_day_count": 0,
+  "multi_day_gap_count": 0,
+  "indicator_warmup_rows_dropped": 99,
+  "final_valid_row_count": 3187,
+  "train_sample_count": 2823,
+  "test_sample_count": 364,
+  "class_balance_train": {
+    "stable": 0.3542,
+    "positive": 0.3535,
+    "negative": 0.2922
+  },
+  "class_balance_test": {
+    "stable": 0.4973,
+    "positive": 0.2912,
+    "negative": 0.2115
+  }
+}

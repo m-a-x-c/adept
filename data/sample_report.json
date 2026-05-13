@@ -1,0 +1,14 @@
+{
+  "allow_imputed_single_day_inside_window": true,
+  "total_samples": 3173,
+  "train_val_samples": 2809,
+  "test_samples": 364,
+  "test_class_balance": {
+    "stable": 0.4973,
+    "positive": 0.2912,
+    "negative": 0.2115
+  },
+  "skipped_gap": 0,
+  "skipped_imputed_window": 0,
+  "skipped_no_truly_next_day_label": 0
+}
